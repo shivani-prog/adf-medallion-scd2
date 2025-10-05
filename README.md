@@ -1,0 +1,1 @@
+# adf-medallion-scd2
